@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omar Mohamed Ali</title>
+    <link rel="stylesheet" href="protofolio.css">
+    <link rel="icon" href="favicon.png">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      transition: background 0.4s ease, color 0.4s ease;
+      padding-top: 70px;
+    }
+
+ 
+    body.dark-mode {
+      background: #0F172A;
+      color: #F1F5F9;
+    }
+    .navbar-dark {
+      background-color: #1E293B !important;
+    }
+
+ 
+    body.light-mode {
+      background: #FFFFFF;
+      color: #1E293B;
+    }
+    .navbar-light {
+      background-color: #F8FAFC !important;
+    }
+
+    section {
+      padding: 100px 0;
+    }
+    nav{
+        border-radius: 15px;
+        width: 95%;
+        margin-left: 30px;
+    }
+    .navbarrrrrr{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    #home{
+        background-repeat: no-repeat;
+        background-size: 100vw 100vh;
+        height: 100vh;
+        width: 100vw;
+        border-radius: 10px;
+    }
+    .name{
+        font-size: 3rem;
+        font-family: inter;
+        text-align: center;
+    }
+    .welcoming{
+               font-family: inter;
+        text-align: center; 
+    }
+    .job{
+          color: rgb(21, 21, 224);
+    }
+    .welcoming{
+        font-size: 20px;
+        color: #9ca3af;
+    }
+    .cta{
+        text-decoration: none;
+        width: 150px;
+        height: 50px;
+        text-align: center;
+       background: linear-gradient(to right, #00c6ff, #0072ff);
+       color: #fff;
+       padding-top: 12px;
+       border-radius: 8px;
+       font-family: 'Poppins' ,sans-serif;
+      font-size: 1.2rem;
+    
+    }
+    .cta_cv{
+              text-decoration: none;
+        width: 150px;
+        
+        text-align: center;
+       background: linear-gradient(to right, #00c6ff, #0072ff);
+       color: #fff;
+       padding-top: 12px;
+       border-radius: 8px;
+       font-family: 'Poppins' ,sans-serif;
+      font-size: 1.2rem;
+    }
+    .cta:hover{
+     
+         transform: scale(1.05) translateY(-5px);
+         transition: 0.5s;
+         box-shadow: 2px 2px gray;
+    }
+    .cta-btns{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .job{
+        font-size: 2.8rem;
+
+    }
+    .I-bulid{
+        font-size: 2.5rem;
+        
+    }
+    .firstpage{
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+    }
+    #home{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+html{
+    scroll-behavior: smooth;
+}
+
+#About {
+ 
+  color: #f1f5f9;
+}
+body.light-mode #About {
+  
+  color: #1e293b;
+}
+#About img {
+  border: 4px solid #38bdf8;
+  transition: transform 0.4s;
+}
+#About img:hover {
+  transform: scale(1.08) rotate(2deg);
+}
+#About h2{
+    font-size: 3rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: normal;
+    font-weight: bold;
+
+}
+.lead{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    color: #ccc;
+    font-size: 1.8rem;
+    text-align: center;
+}
+.identify{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    color: gray;
+    font-size: 1.3rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+body.dark-mode {
+  background: #0F172A;
+  color: #F1F5F9;
+}
+
+body.dark-mode .job {
+  color: #38bdf8; 
+}
+body.dark-mode .welcoming {
+  color: #94a3b8; 
+}
+body.dark-mode .cta {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+}
+body.dark-mode #About .lead {
+  color: #ccc;
+}
+body.dark-mode #About .identify {
+  color: #9ca3af;
+}
+
+body.light-mode {
+  background: #FFFFFF;
+  color: #1E293B;
+}
+
+body.light-mode .job {
+  color: #2563eb; 
+}
+body.light-mode .welcoming {
+  color: #475569; 
+}
+body.light-mode .cta {
+  background: linear-gradient(to right, #3b82f6, #2563eb);
+  color: #fff;
+}
+body.light-mode #About .lead {
+  color: #334155;
+}
+body.light-mode #About .identify {
+  color: #475569;
+
+}
+body.light-mode {
+  background: #f9fafb;
+  color: #1E293B;
+}
+.cv_container{
+  height: 70px;
+  width: 200px;
+}
+        .all{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 70px;
+        }
+            body {
+      background: #0F172A;
+      color: #F1F5F9;
+    }
+    .skill_card{
+         background: rgba(255, 255, 255, 0.05);
+           background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+         width:300px;
+         height: 300px;
+           overflow: hidden;
+    }
+    .skill_card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.4);
+}
+
+    .skill_title{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 3.5rem;
+        font-style: normal;
+        font-weight: bold;
+        text-align: center;
+        color: #ffff;
+        margin-top: 20px;
+    }
+    .my_skills{
+            font-family: Arial, Helvetica, sans-serif;
+        font-size: 2rem;
+        font-style: normal;
+        font-weight: bold;
+        text-align: center;
+        color: #38bdf8;
+        margin-top: 20px;
+    }
+   #icon {
+  font-size: 40px;
+  color: white;
+  background: #007BFF;
+  padding: 15px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+.skill_card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+  padding: 2px;
+  background: linear-gradient(45deg, #007BFF, #00FFB9, #FF0099);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  animation: rotate 4s linear infinite;
+}
+@keyframes rotate {
+  0% { transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+}
+
+body.light-mode.skill_card {
+  border: 2px solid transparent;
+  border-radius: 15px;
+  background: #fff;
+  transition: 0.3s;
+}
+
+body.light-mode.skill_card:hover {
+  border: 2px solid #00bcd4;
+  box-shadow: 0 0 20px rgba(0,188,212,0.3);
+  transform: translateY(-8px);
+}
+#skills a{
+              text-decoration: none;
+        width: 150px;
+        
+        text-align: center;
+       background: linear-gradient(to right, #00c6ff, #0072ff);
+       color: #fff;
+       padding-top: 12px;
+       border-radius: 8px;
+       font-family: 'Poppins' ,sans-serif;
+      font-size: 1.2em;
+     display: flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: center;
+    padding-bottom:6px ;
+}
+#skills a:hover{
+           transform: scale(1.05) translateY(-5px);
+         transition: 0.5s;
+         box-shadow: 2px 2px gray;
+        
+}
+.seemore{
+       display: flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: center;
+     margin-top: 30px;
+}
+.first_certificate{
+  display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+   
+}
+.first_certificate img{
+  border-radius: 15px;
+}
+    .card{
+         background: rgba(255, 255, 255, 0.05);
+           background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+         width:300px;
+         height: 340px;
+           overflow: hidden;
+           z-index: 0;
+    }
+    .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.4);
+}
+.category{
+  z-index: 0;
+  color: #38bdf8;
+  margin-top: 15px;
+  margin-bottom: 7px;
+}
+.open_certificate,.download_certificate{
+  width: 70px;
+  height: 40px;
+  background:linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 10px;
+
+}
+.download_certificate{
+    width: 90px;
+  height: 40px;
+  background:linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 10px;
+}
+.open_dowenload{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+.open_certificate:hover,.download_certificate:hover{
+             transform: scale(1.05) translateY(-5px);
+         transition: 0.5s;
+         box-shadow: 2px 2px gray;
+}
+.Certificates{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3.5rem;
+    font-style: normal;
+    font-weight: bold;
+    text-align: center;
+    color: #ffff;
+    margin-bottom: 20px;
+}
+.skill_card, .card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+.skill_card::before,
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;                          
+  background: conic-gradient(
+    from 0deg,
+    #00bcd4, #7c3aed, #ff0080, #00bcd4
+  );
+ 
+  -webkit-mask: 
+    linear-gradient(#000 0 0) content-box, 
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: 
+    linear-gradient(#000 0 0) content-box, 
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+
+  animation: spinBorder 6s linear infinite;
+  pointer-events: none;                    
+  z-index: 1;
+}
+
+@keyframes spinBorder { to { transform: rotate(1turn); } }
+.skill_card > *, .card > * { position: relative; z-index: 2; }
+.skill_card, .card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+.skill_card::before,
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;                           
+  background: conic-gradient(
+    from 0deg,
+    #00bcd4, #7c3aed, #ff0080, #00bcd4
+  );
+  -webkit-mask: 
+    linear-gradient(#000 0 0) content-box, 
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: 
+    linear-gradient(#000 0 0) content-box, 
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+
+  animation: spinBorder 6s linear infinite;
+  pointer-events: none;                    
+  z-index: 1;
+}
+@keyframes spinBorder { to { transform: rotate(1turn); } }
+.skill_card > *, .card > * { position: relative; z-index: 2; }
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.5); 
+}
+#contact h1{
+  text-align: center;
+  margin-bottom: 40px;
+          font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: 3.5rem;
+        font-style: normal;
+        font-weight: bold;
+        text-align: center;
+        color: #ffff;
+        margin-top: 20px;
+}
+.contact_form{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+  background: #ffffff21;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+   
+.input_group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #ffffff;
+  font-style: italic;
+  font-family:'Times New Roman', Times, serif;
+}
+body.light-mode .input_group label {
+  color: #222222;
+}
+.input_group input,
+.input_group textarea {
+  width: 300px;
+  min-width: 100%;
+  padding: 5px;
+  border: none;
+  border-bottom: 1.5px solid #f0f0f0;
+  border-radius: 4.5px;
+  outline: none;
+  font-size: 1rem;
+  transition: border 0.3s;
+  background-color: rgba(255, 255, 255, 0.425);
+  text-align: center;
+  color: #ccc;
+}
+.input_group input:focus,
+.input_group textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0,123,255,0.3);
+  transform: translatex(0.3rem);
+}
+.contact_form button {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 5px;
+}
+
+.contact_form button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+
+.input_group input::placeholder,
+.input_group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.8); 
+  font-style: italic;
+}
+
+body.light-mode .input_group input::placeholder,
+body.light-mode .input_group textarea::placeholder {
+  color: rgba(0, 0, 0, 0.6); 
+}
+
+
+.contact_cards div {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  width: 300px;
+
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact_cards div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(0,123,255,0.4);
+}
+
+.contact_cards i {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+.contact_cards{
+  display: flex;
+  flex-direction: row;
+  gap: 100px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+.contact_cards div:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 0 25px rgba(0,123,255,0.6);
+  transition: all 0.4s;
+}
+
+
+
+
+.contact_cards div {
+  position: relative; /* لازم للـ border المتحرك */
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden; /* مهم للـ border */
+}
+
+/* Border animation زي Skills Cards */
+.contact_cards div::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(
+    from 0deg,
+    #00bcd4, #7c3aed, #ff0080, #00bcd4
+  );
+  -webkit-mask: 
+    linear-gradient(#000 0 0) content-box, 
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask: 
+    linear-gradient(#000 0 0) content-box, 
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+
+  animation: spinBorder 6s linear infinite;
+  pointer-events: none; /* علشان الـ hover يشتغل */
+  z-index: 1;
+}
+
+@keyframes spinBorder { to { transform: rotate(1turn); } }
+
+/* نصوص و أيقونات فوق الـ border */
+.contact_cards div > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Hover effects الأصلية متسيبة زي ما هي */
+.contact_cards div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(0,123,255,0.4);
+}
+.my_skills{
+  padding: 0px;
+}
+#certificates{
+  padding: 0px;
+}
+@media (750px){
+
+}
+  </style>
+</head>
+<body class="dark-mode"> 
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark px-3 shadow">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#"><img src="favicon.png" alt="" width="70px" height="60px"> Omar Mohamed Ali</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav me-3">
+          <li class="nav-item"><a class="nav-link" href="#home" data-ar="الرئيسيه">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#About" data-ar="عني">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills" data-ar="مهاراتي">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects" data-ar="مشارعي">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certificates" data-ar="لشهادات">Certificates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-ar="تواصل معي">Contact Me</a></li>
+        </ul>
+        <button class="btn btn-outline-info me-2" id="langToggle">🌐 عربي</button>
+        <button class="btn btn-light" id="themeToggle">☀️</button>
+      </div>
+    </div>
+  </nav>
+  <section id="home">
+    <div class="firstpage"><h1 data-en="Home"  class="name" >Hello Iam Omar Mohamed Ali,  <br>
+    <span class="job" data-ar=>I am front end developer</span>
+     <br> <span class="I-bulid">I build modern, responsive, and user-friendly web apps</span></h1>
+    <p class="welcoming">Welcome to my portfolio!🎉</p>
+    </div>
+    <div class="cta-btns">
+        <a href="#projects" class="cta">View My projects</a>
+<a href="#contact" class="cta">Contact Me</a>
+</div>
+<a href="Omar_Mohamed_Ali_CV_Professional.docx" class="cta" download="Omar_Mohamed_Ali_CV_Professional" style="margin-top: 10px;">Download  CV</a>
+
+</section>
+    <section id="About" class="py-5 text-center">
+  <div class="About-container">
+    <img src="favicon.png" alt="Omar Mohamed Ali" class="rounded-circle mb-3" width="200">
+    <h2>About Me</h2>
+    <p class="lead">I am a passionate Front-End Developer who loves building modern and responsive web applications. 🚀</p>
+    <p class="identify">My name is Omar Mohamed Ali, <br>At just 14, I’m building projects that deliver modern design and smooth user experiences. <br>
+Age is just a number, but code is my language. 💻 </p>
+  </div>
+</section>
+
+</section>
+  <section id="skills">
+    <h1 data-en="Skills" data-ar="المهارات" class="skill_title">Skills</h1>
+    <p class="my_skills">Here are my skills...</p>
+
+<div class="all">
+
+    <div class="skill_card">
+      <div class="border_animation"></div>
+      <i class="fa-brands fa-html5" id="icon"> 
+      </i>
+      <h3 class="skill_name">HTML</h3>
+      <p class="Ican">Building semantic and accessible web pages.</p>
+    </div>
+    <div class="skill_card">
+      <div class="border_animation"></div>
+            <i class="fa-brands fa-css3-alt" id="icon"></i>
+      <h3 class="skill_name">CSS</h3>
+      <p class="Ican">Styling websites with layouts, animations, and responsiveness.</p>
+    </div>
+    <div class="skill_card">
+      <div class="border_animation"></div>
+                  <i class="fa-brands fa-square-js"  id="icon"></i>
+      <h3 class="skill_name">JAVA SCRIPT</h3>
+      <p class="Ican">Creating dynamic and interactive user experiences.</p>
+    </div>
+</div>
+ <div class="seemore">
+<a href="moreskills.html" class="seemore_btn" id="#seemore_btn">See All</a>
+
+ </div>
+</section>
+  <section id="projects"><h1 data-en="Projects" data-ar="المشاريع">Projects</h1><p>Check out my work...</p></section>
+  <section id="certificates">
+    <h1 data-en="Certificates" data-ar="الشهادات" class="Certificates">Certificates</h1>
+
+    <div class="first_certificate">
+      <div class="card">
+        <div class="border_animation"></div>
+      <img src="certificate1.jpg" alt="" width="250px" height="200px">
+      <h3 class="category">HTML & CSS</h3>
+      <div class="open_dowenload">
+      <a href="certificate1.jpg" class="open_certificate">Open</a>
+      <a href="certificate1.jpg" download="certificate1.jpg" class="download_certificate">Download</a>
+      </div>
+      </div>
+</div>
+    </div>
+  </section>
+
+<section id="contact">
+  <h1 data-en="Contact Me" data-ar="اتصل بي">Contact Me</h1>
+  
+  <div class="contact_form">
+    <form action="">
+      <div class="input_group">
+        <label for="name" class="input_name"><i class="fa-solid fa-user"></i> Name:</label>
+        <input type="text" id="name"  placeholder="Enter your Name " required style="margin-bottom: 3px;">
+      </div>
+
+      <div class="input_group">
+        <label for="email" class="input_name"> <i class="fa-solid fa-envelope"></i> Email:</label>
+        <input type="email" id="email" placeholder="Enter your Email" required style="margin-bottom: 3px;">
+      </div>
+
+      <div class="input_group">
+        <label for="message" class="input_name"> <i class="fa-solid fa-message"></i> Message:</label>
+        <textarea id="message" placeholder="Leave us a message"></textarea>
+      </div>
+
+      <button type="submit" class="send_btn">Send</button>
+    </form>
+  </div>
+  <div class="contact_cards">
+    <div class="email">
+      <i class="fas fa-envelope"></i>
+      <h4>Email:</h4>
+      <p>omarrmohamedali2011@gmail.com</p>
+    </div>
+    <div class="phone">
+      <i class="fas fa-phone"></i>
+<h4>Phone:</h4>
+<p>+966 54315840</p>
+    </div>
+  </div>
+</section>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <script>
+    const themeToggle = document.getElementById("themeToggle");
+    const langToggle = document.getElementById("langToggle");
+    const body = document.body;
+    const navbar = document.querySelector(".navbar");
+
+    themeToggle.addEventListener("click", () => {
+      body.classList.toggle("light-mode");
+      body.classList.toggle("dark-mode");
+
+      if (body.classList.contains("light-mode")) {
+        themeToggle.textContent = "🌙";
+        themeToggle.classList.remove("btn-light");
+        themeToggle.classList.add("btn-dark");
+        navbar.classList.remove("navbar-dark");
+        navbar.classList.add("navbar-light");
+      } else {
+        themeToggle.textContent = "☀️";
+        themeToggle.classList.remove("btn-dark");
+        themeToggle.classList.add("btn-light");
+        navbar.classList.remove("navbar-light");
+        navbar.classList.add("navbar-dark");
+      }
+    });
+
+    langToggle.addEventListener("click", () => {
+      const isEnglish = document.documentElement.lang === "en";
+      if (isEnglish) {
+        document.documentElement.lang = "ar";
+        document.documentElement.dir = "rtl";
+        langToggle.textContent = "🌐 English";
+        document.querySelectorAll("[data-ar]").forEach(el => {
+          el.textContent = el.getAttribute("data-ar");
+        });
+      } else {
+        document.documentElement.lang = "en";
+        document.documentElement.dir = "ltr";
+        langToggle.textContent = "🌐 عربي";
+        document.querySelectorAll("[data-en]").forEach(el => {
+          el.textContent = el.getAttribute("data-en");
+        });
+      }
+    });
+  </script>
+<script src="protofolio.js"></script>
+</body>
+</html>
+

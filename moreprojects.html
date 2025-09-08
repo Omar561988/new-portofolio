@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>More Projects</title>
+<link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+<style>
+/* General Body */
+body {
+    background: #0F172A;
+    color: #F1F5F9;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body.light-mode {
+    background: #F1F5F9;
+    color: #0F172A;
+}
+
+/* Projects Section */
+#projects {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#projects h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #fff;
+    transition: color 0.4s ease;
+}
+
+#projects p {
+    font-size: 1.5rem;
+    color: #ccc;
+    margin-bottom: 50px;
+    transition: color 0.4s ease;
+}
+
+body.light-mode #projects h1,
+body.light-mode #projects p {
+    color: #1e293b;
+}
+
+/* Projects Container */
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Project Card */
+.project-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.4s, border 0.4s;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.4s;
+}
+
+.project-card img:hover {
+    transform: scale(1.05);
+}
+
+.project-card h2 {
+    margin: 10px 0;
+    font-size: 1.4rem;
+    color: #ccc;
+}
+
+.project-card p {
+    font-size: 1rem;
+    color: #00bcd4;
+    margin-bottom: 15px;
+}
+
+.project-card a {
+    display: inline-block;
+    padding: 8px 15px;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.project-card a:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* 🔥 Border Animation */
+.project-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 15px;
+    padding: 2px;
+    background: conic-gradient(from 0deg, #00bcd4, #7c3aed, #ff0080, #00bcd4);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: spinBorder 6s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.project-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes spinBorder {
+    to { transform: rotate(1turn); }
+}
+
+/* Dark & Light Mode for Cards */
+body.dark-mode .project-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid rgba(255,255,255,0.1);
+}
+
+body.dark-mode .project-card:hover {
+    box-shadow: 0 0 20px rgba(0, 188, 212, 0.4);
+}
+
+body.light-mode .project-card {
+    background: rgba(0,0,0,0.05);
+    border: 2px solid #000;
+}
+
+body.light-mode .project-card:hover {
+    border: 2px solid #2563eb;
+    box-shadow: 0 0 20px rgba(59,130,246,0.3);
+}
+
+/* Hover effect for cards */
+.project-card:hover {
+    transform: translateY(-10px);
+ box-shadow: 0 0 20px rgba(0, 123, 255, 0.4);
+}
+
+/* See More Projects Button */
+.see-more-projects {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.see-more-btn {
+    text-decoration: none;
+    width: 160px;
+    height: 45px;
+    text-align: center;
+    line-height: 45px;
+    background: linear-gradient(to right,#00c6ff,#0072ff);
+    color: #fff;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    display: inline-block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.see-more-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Dark & Light Mode for Button */
+body.dark-mode .see-more-btn {
+    background: linear-gradient(to right, #00bcd4, #7c3aed);
+}
+
+body.light-mode .see-more-btn {
+    background: linear-gradient(to right, #3b82f6, #2563eb);
+}
+</style>
+</head>
+<body>
+
+<section id="projects">
+    <h1 data-en="More Projects" data-ar="المزيد من المشاريع">More Projects</h1>
+    <p data-en="Check out my additional work..." data-ar="اطلع على أعمالي الإضافية...">Check out my additional work...</p>
+    
+    <div class="projects-container">
+        <div class="project-card">
+            <img src="resturante menu.png" alt="Project 1">
+            <h2>Online resturant menu</h2>
+            <p>HTML, CSS & JS</p>
+            <a href="https://splendid-salmiakki-de89f5.netlify.app/" target="_blank">View</a>
+        </div>
+        <div class="project-card">
+            <img src="todo list.png" alt="Project 2">
+            <h2>Todo list</h2>
+            <p>HTML, CSS & JS</p>
+            <a href="https://stellular-pavlova-9ed9d0.netlify.app/" target="_blank">View</a>
+        </div>
+        <div class="project-card">
+            <img src="landing page for adidas.png" alt="Project 3">
+            <h2>Adidas landing page</h2>
+            <p>HTML & CSS</p>
+            <a href="https://spiffy-fenglisu-6bde3e.netlify.app/" target="_blank">View</a>
+        </div>
+        <div class="project-card">
+            <img src="password genrator.png" alt="Project 4">
+            <h2>Password genrator</h2>
+            <p>HTML, CSS & JS</p>
+            <a href="https://boisterous-tanuki-ef7822.netlify.app/" target="_blank">View</a>
+        </div>
+                <div class="project-card">
+            <img src="guess game.png" alt="Project 4">
+            <h2>Guess game</h2>
+            <p>HTML, CSS & JS</p>
+            <a href="https://superlative-entremet-267ffa.netlify.app/" target="_blank">View</a>
+        </div>
+                <div class="project-card">
+            <img src="rock paper game.png" alt="Project 4">
+            <h2>Rock , sciossor & paper game</h2>
+            <p>HTML, CSS & JS</p>
+            <a href="https://jocular-naiad-a19b72.netlify.app/" target="_blank">View</a>
+        </div>
+                <div class="project-card">
+            <img src="calculator app.png" alt="Project 4">
+            <h2>Calculator</h2>
+            <p>HTML, CSS & JS</p>
+            <a href="https://frolicking-sunflower-6f0f00.netlify.app/" target="_blank">View</a>
+        </div>
+                        <div class="project-card">
+            <img src="protofoloi1last.png" alt="Project 4">
+            <h2>Portofolio</h2>
+            <p>HTML & CSS </p>
+            <a href="https://famous-fox-567f7c.netlify.app/" target="_blank">View</a>
+        </div>
+                                <div class="project-card">
+            <img src="landing page for egypt.png" alt="Project 4">
+            <h2>Lnading page for Egypt</h2>
+            <p>HTML & CSS</p>
+            <a href="https://taupe-boba-c16392.netlify.app/" target="_blank">View</a>
+        </div>
+    </div>
+
+    <div class="see-more-projects">
+        <a href="index.html" class="see-more-btn" data-en="Back to Projects" data-ar="العودة للمشاريع">Back to Home</a>
+    </div>
+</section>
+
+</body>
+</html>
